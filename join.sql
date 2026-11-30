@@ -35,4 +35,7 @@ on student.id = course.id;
 
 
 
+
+
+
 select * from course;
